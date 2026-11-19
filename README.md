@@ -2,13 +2,13 @@
 ### Developer
 Name                                                                       | Version
 ----                                                                       | -------
-[git](https://github.com/git-for-windows/git/releases)                     | 2.56.0.4
+[git](https://github.com/git-for-windows/git/releases)                     | 2.56.1
 [java](https://www.oracle.com/java/technologies/downloads/)                | 27.0.1
-[nodejs](https://nodejs.org/en/download/current/)                          | 26.13.0
+[nodejs](https://nodejs.org/en/download/current/)                          | 26.13.1
 [npm](https://github.com/npm/cli)                                          | 12.0.1
 [sqlite](http://www.sqlite.org/download.html)                              | 3.54.1
 [sqlitespy](http://www.yunqa.de/delphi/doku.php/products/sqlitespy/index)  | 1.9.39
-[vscode](https://code.visualstudio.com/updates)                            | 1.145.2
+[vscode](https://code.visualstudio.com/updates)                            | 1.147.0
 
 ### Video
 Name                                                                       | Version
@@ -24,7 +24,7 @@ Name                                                                       | Ver
 ### Image
 Name                                                                       | Version
 ----                                                                       | -------
-[exiftool](http://www.sno.phy.queensu.ca/~phil/exiftool/)                  | 13.61
+[exiftool](http://www.sno.phy.queensu.ca/~phil/exiftool/)                  | 13.64
 [paint.net](http://www.getpaint.net/download.html)                         | 5.1.12
 
 ### Audio
