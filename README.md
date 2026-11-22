@@ -14,10 +14,10 @@ Name                                                                       | Ver
 Name                                                                       | Version
 ----                                                                       | -------
 [atomicparsley](https://github.com/wez/atomicparsley)                      | 20240608
-[ffmpeg](http://www.ffmpeg.org/download.html)                              | 9.0.2
+[ffmpeg](http://www.ffmpeg.org/download.html)                              | 9.1.0
 [handbrake](http://handbrake.fr/downloads.php)                             | 1.11.2
 [mediainfo](http://mediaarea.net/us/MediaInfo/Download/Windows)            | 26.10
-[mkvtoolnix](https://mkvtoolnix.download/downloads.html)                   | 103.0
+[mkvtoolnix](https://mkvtoolnix.download/downloads.html)                   | 104.0
 [subtitle-edit](https://github.com/SubtitleEdit/subtitleedit/releases)     | 5.3.0
 [vlc](https://www.videolan.org/vlc/download-windows.html)                  | 3.0.21
 
