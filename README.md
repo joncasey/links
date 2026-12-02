@@ -4,11 +4,11 @@ Name                                                                       | Ver
 ----                                                                       | -------
 [git](https://github.com/git-for-windows/git/releases)                     | 2.56.1
 [java](https://www.oracle.com/java/technologies/downloads/)                | 27.0.1
-[nodejs](https://nodejs.org/en/download/current/)                          | 26.13.1
+[nodejs](https://nodejs.org/en/download/current/)                          | 26.14.0
 [npm](https://github.com/npm/cli)                                          | 12.0.1
 [sqlite](http://www.sqlite.org/download.html)                              | 3.54.1
 [sqlitespy](http://www.yunqa.de/delphi/doku.php/products/sqlitespy/index)  | 1.9.39
-[vscode](https://code.visualstudio.com/updates)                            | 1.147.0
+[vscode](https://code.visualstudio.com/updates)                            | 1.149.0
 
 ### Video
 Name                                                                       | Version
