@@ -8,7 +8,7 @@ Name                                                                       | Ver
 [npm](https://github.com/npm/cli)                                          | 12.0.1
 [sqlite](http://www.sqlite.org/download.html)                              | 3.54.1
 [sqlitespy](http://www.yunqa.de/delphi/doku.php/products/sqlitespy/index)  | 1.9.39
-[vscode](https://code.visualstudio.com/updates)                            | 1.150.0
+[vscode](https://code.visualstudio.com/updates)                            | 1.151.0
 
 ### Video
 Name                                                                       | Version
@@ -24,13 +24,13 @@ Name                                                                       | Ver
 ### Image
 Name                                                                       | Version
 ----                                                                       | -------
-[exiftool](http://www.sno.phy.queensu.ca/~phil/exiftool/)                  | 13.67
+[exiftool](http://www.sno.phy.queensu.ca/~phil/exiftool/)                  | 13.69
 [paint.net](http://www.getpaint.net/download.html)                         | 5.1.12
 
 ### Audio
 Name                                                                       | Version
 ----                                                                       | -------
-[mp3tag](http://www.mp3tag.de/en/download.html)                            | 3.37
+[mp3tag](http://www.mp3tag.de/en/download.html)                            | 3.37.1
 
 ### Utility
 Name                                                                       | Version
