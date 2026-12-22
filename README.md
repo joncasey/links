@@ -24,7 +24,7 @@ Name                                                                       | Ver
 ### Image
 Name                                                                       | Version
 ----                                                                       | -------
-[exiftool](http://www.sno.phy.queensu.ca/~phil/exiftool/)                  | 13.69
+[exiftool](http://www.sno.phy.queensu.ca/~phil/exiftool/)                  | 13.70
 [paint.net](http://www.getpaint.net/download.html)                         | 5.1.12
 
 ### Audio
