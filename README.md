@@ -4,7 +4,7 @@ Name                                                                       | Ver
 ----                                                                       | -------
 [git](https://github.com/git-for-windows/git/releases)                     | 2.56.1
 [java](https://www.oracle.com/java/technologies/downloads/)                | 27.0.1
-[nodejs](https://nodejs.org/en/download/current/)                          | 26.15.0
+[nodejs](https://nodejs.org/en/download/current/)                          | 26.15.1
 [npm](https://github.com/npm/cli)                                          | 12.0.1
 [sqlite](http://www.sqlite.org/download.html)                              | 3.54.1
 [sqlitespy](http://www.yunqa.de/delphi/doku.php/products/sqlitespy/index)  | 1.9.39
@@ -15,8 +15,8 @@ Name                                                                       | Ver
 ----                                                                       | -------
 [atomicparsley](https://github.com/wez/atomicparsley)                      | 20240608
 [ffmpeg](http://www.ffmpeg.org/download.html)                              | 9.1.0
-[handbrake](http://handbrake.fr/downloads.php)                             | 1.11.2
-[mediainfo](http://mediaarea.net/us/MediaInfo/Download/Windows)            | 26.10
+[handbrake](http://handbrake.fr/downloads.php)                             | 1.12.0
+[mediainfo](http://mediaarea.net/us/MediaInfo/Download/Windows)            | 26.12
 [mkvtoolnix](https://mkvtoolnix.download/downloads.html)                   | 104.0
 [subtitle-edit](https://github.com/SubtitleEdit/subtitleedit/releases)     | 5.3.0
 [vlc](https://www.videolan.org/vlc/download-windows.html)                  | 3.0.21
@@ -30,7 +30,7 @@ Name                                                                       | Ver
 ### Audio
 Name                                                                       | Version
 ----                                                                       | -------
-[mp3tag](http://www.mp3tag.de/en/download.html)                            | 3.37.1
+[mp3tag](http://www.mp3tag.de/en/download.html)                            | 3.37.2
 
 ### Utility
 Name                                                                       | Version
